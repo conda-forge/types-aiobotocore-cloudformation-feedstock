@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.10.0"
+  version: "3.11.0"
 
 package:
   name: types-aiobotocore-cloudformation
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-aiobotocore-cloudformation/types_aiobotocore_cloudformation-${{ version }}.tar.gz
-  sha256: 123ef17c24b85d1e56181748849a1de8c6eadca1fcdf4b72ca0eed905610f505
+  sha256: 1df21a19dcab0d3846113f3b05597b20ae3c232b03de7688255401e9da48bc4a
 
 build:
   number: 0
